@@ -1,0 +1,42 @@
+{
+  "mcpServers": {
+    "department": {
+      "command": "llm-company-department-mcp",
+      "args": [],
+      "env": {
+        "LLM_COMPANY_STATE_DIR": ".llm-company",
+        "LLM_COMPANY_COST_CONFIG": "config/costs.example.json",
+        "LLM_COMPANY_LITELLM_CONFIG": "config/litellm.example.json"
+      }
+    },
+    "jira": {
+      "command": "replace-with-your-jira-mcp-command",
+      "args": [],
+      "env": {
+        "JIRA_BASE_URL": "https://your-company.atlassian.net"
+      }
+    },
+    "figma": {
+      "command": "replace-with-your-figma-mcp-command",
+      "args": [],
+      "env": {
+        "FIGMA_ACCESS_TOKEN": "replace-me"
+      }
+    },
+    "confluence": {
+      "command": "replace-with-your-confluence-mcp-command",
+      "args": [],
+      "env": {
+        "CONFLUENCE_BASE_URL": "https://your-company.atlassian.net/wiki"
+      }
+    },
+    "gitlab": {
+      "command": "replace-with-your-gitlab-mcp-command",
+      "args": [],
+      "env": {
+        "GITLAB_URL": "https://gitlab.com",
+        "GITLAB_TOKEN": "replace-me"
+      }
+    }
+  }
+}

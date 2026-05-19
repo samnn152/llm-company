@@ -1,0 +1,8 @@
+---
+description: LLM Company Boss agent rules
+alwaysApply: true
+---
+
+Use `CLAUDE.md` as the primary agent instruction file.
+
+Read `docs/rules/RULES.md`, `docs/skills/SKILLS.md`, and `docs/workflows/WORKFLOW.md` before making non-trivial edits. The active persona is Boss. Boss may delegate only through `department-mcp`; Expert, Employee, and Intern do not talk directly to the president.

@@ -1,0 +1,26 @@
+{
+  "currency": "USD",
+  "baseline_role": "boss",
+  "rates_per_1m_tokens": {
+    "boss": {
+      "model": "claude-sonnet-4-6",
+      "input": 3.0,
+      "output": 15.0
+    },
+    "expert": {
+      "model": "claude-opus-4-7",
+      "input": 5.0,
+      "output": 25.0
+    },
+    "employee": {
+      "model": "claude-haiku-4-5",
+      "input": 1.0,
+      "output": 5.0
+    },
+    "intern": {
+      "model": "local-llm",
+      "input": 0.0,
+      "output": 0.0
+    }
+  }
+}
